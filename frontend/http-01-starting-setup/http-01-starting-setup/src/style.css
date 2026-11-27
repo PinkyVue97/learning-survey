@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* @tailwind base; @tailwind components; e @tailwind utilities sono 3 direttive di Tailwind CSS che indicano quali parti del framework devono essere incluse nel CSS generato durante la compilazione: 
+- @tailwind base;
+Include gli stili di base di Tailwind, chiamati Preflight. Servono a uniformare alcuni stili predefiniti del browser, per esempio margini, titoli, bordi e altri elementi HTML.
+- @tailwind components;
+Include il livello destinato agli stili dei componenti. Nella versione 3 di Tailwind, questo livello può essere usato anche per definire classi personalizzate riutilizzabili.
+- @tailwind utilities;
+Include le classi utility di Tailwind: quelle che userai principalmente per personalizzare gli elementi HTML direttamente nei template Vue. */
+
+/* L'ordine è importante: prima gli stili di base, poi il livello dei componenti e infine le utility */
+
+/* Il messaggio Unknown at rule @tailwindcss(unknownAtRules) significa che il controllo CSS di VS Code non riconosce una direttiva @ come una regola CSS standard. */
+
+
+/* Nei selettori seguenti verrà imposto a livello globale e per impostazione predefinita lo sfondo color crema e il testo avrà un colore scuro e leggibile color verde scuro */
+
+
+@layer base {
+  html {
+    @apply font-sans;
+  }
+
+  body {
+    @apply m-0 bg-cream text-slate-800;
+  }
+}

@@ -1,0 +1,45 @@
+# ==================================================
+# GITIGNORE - LEARNING SURVEY
+# ==================================================
+# Indica a Git quali file e cartelle ignorare.
+# I file esclusi non vengono aggiunti al repository
+# e rimangono comunque presenti sul computer.
+#
+# Serve a evitare di versionare:
+# - dipendenze e file generati automaticamente;
+# - file di compilazione;
+# - configurazioni locali e credenziali;
+# - file temporanei e materiale didattico.
+# ==================================================
+
+
+# Vue.js e Node.js
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ASP.NET Core e Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Configurazioni locali e credenziali
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+secrets.json
+
+# File temporanei
+*.log
+.DS_Store
+Thumbs.db
+
+# Materiale didattico e file residui
+frontend/http-01-starting-setup/http-01-starting-setup/HOW-TO-USE.pdf
+frontend/http-01-starting-setup/package-lock.json

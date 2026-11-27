@@ -1,0 +1,20 @@
+APPUNTI TECNICI - LEARNING SURVEY
+=================================
+
+BACKEND - ASP.NET CORE
+
+1. Http01StartingSetup.Api.csproj
+
+Configurazione:
+<Nullable>enable</Nullable>
+
+Significato:
+Abilita i controlli di nullable reference types in C#.
+
+Permette al compilatore di segnalare possibili utilizzi
+di valori null nelle variabili e proprietà dichiarate
+come non nullable.
+
+Obiettivo:
+Individuare potenziali errori legati ai valori null
+durante la compilazione.
